@@ -62,7 +62,8 @@ app.use('/api/admin', adminRoutes);
 app.use(notFound);
 app.use(errorHandler);
 
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || mongodb+srv://quizify-user:jyothi123@cluster0.5ievvcg.mongodb.net/quizify?retryWrites=true&w=majority
+;
 server.listen(PORT, () => {
   console.log(`Quizify server running on http://localhost:${PORT} (${process.env.NODE_ENV || 'development'})`);
 });
