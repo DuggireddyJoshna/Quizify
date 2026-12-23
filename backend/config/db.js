@@ -2,7 +2,7 @@
 const mongoose = require('mongoose');
 
 const connectDB = async () => {
-  const mongoURI = process.env.MONGO_URI;
+  const mongoURI = mongodb+srv://quiz:quiz123@cluster0.5ievvcg.mongodb.net/quizify?retryWrites=true&w=majority
 
   if (!mongoURI) {
     throw new Error('MONGO_URI is missing from environment variables');
